@@ -1,1 +1,1 @@
-![pobre foi morto](bagos.jpeg)
+![pobre foi morto](bagos2.gif)
